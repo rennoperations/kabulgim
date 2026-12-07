@@ -1,0 +1,29 @@
+{
+  "name": "kabul-card-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:online": "node scripts/dev-online.mjs",
+    "start": "node server/index.ts",
+    "server": "node server/index.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test:rules": "node scripts/verify-rules.ts",
+    "test:online": "node scripts/verify-online.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
